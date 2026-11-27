@@ -2,12 +2,13 @@
 
 STM32G431RBT6 + TI DRV8303 + SimpleFOC motor bring-up, calibration, and FOC
 control sketches. Each sketch imports the standalone
-[`DRV8303`](../DRV8303) Arduino library (`#include <DRV8303.h>`).
+[`DRV8303`](https://github.com/Klutzhehe/DRV8303) Arduino library (`#include <DRV8303.h>`).
 
 ## Required Libraries & Board Package
 
-1. **DRV8303 (`>= 1.1.0`)** — install from the separate `DRV8303` library
-   repository (clone into `Documents/Arduino/libraries/DRV8303` or install via
+1. **DRV8303 (`>= 1.1.0`)** — install from the separate
+   [`DRV8303`](https://github.com/Klutzhehe/DRV8303) library repository (clone into
+   `Documents/Arduino/libraries/DRV8303` or install via
    **Sketch → Include Library → Add .ZIP Library...** using `DRV8303.zip`).
 2. **Simple FOC (`>= 2.4.0`)** — install via the Arduino Library Manager.
 3. **SimpleFOCDrivers (`>= 1.0.9`)** — required for `DRV8303_SensorlessESC`.
@@ -59,3 +60,7 @@ arduino-cli compile `
   --library ..\DRV8303 `
   sketches\DRV8303_FullFOC
 ```
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
